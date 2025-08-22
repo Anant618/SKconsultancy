@@ -2,7 +2,7 @@ Official static website for **SK Engineering Consultancy**, showcasing services,
 
 ## Live Site
 
-Visit the live site at: **[ https://skconsultancy.org/ ](https://skconsultancy.org/ )**
+Visit the live site at: **[ [https://skconsultancy.org/ ](https://skconsultancy.org/](https://anant618.github.io/SKconsultancy/) )**
 
 ## Overview
 
